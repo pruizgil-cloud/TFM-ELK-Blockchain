@@ -1,0 +1,243 @@
+{
+  "mappings": {
+    "dynamic": true,
+    "properties": {
+      "@timestamp": {
+        "type": "date"
+      },
+      "event_type": {
+        "type": "keyword"
+      },
+      "network": {
+        "type": "keyword"
+      },
+      "chain_id": {
+        "type": "long"
+      },
+      "data_source": {
+        "type": "keyword"
+      },
+      "block": {
+        "properties": {
+          "number": {
+            "type": "long"
+          },
+          "hash": {
+            "type": "keyword"
+          },
+          "parent_hash": {
+            "type": "keyword"
+          },
+          "miner": {
+            "type": "keyword"
+          },
+          "timestamp": {
+            "type": "date",
+            "format": "epoch_second||strict_date_optional_time"
+          },
+          "transactions_count": {
+            "type": "long"
+          },
+          "gas_used": {
+            "type": "long"
+          },
+          "gas_limit": {
+            "type": "long"
+          },
+          "gas_utilization_pct": {
+            "type": "float"
+          },
+          "base_fee_gwei": {
+            "type": "double"
+          },
+          "source": {
+            "type": "keyword"
+          }
+        }
+      },
+      "comparison": {
+        "properties": {
+          "block_number": {
+            "type": "long"
+          },
+          "hash_infura": {
+            "type": "keyword"
+          },
+          "hash_etherscan": {
+            "type": "keyword"
+          },
+          "hash_match": {
+            "type": "boolean"
+          },
+          "gas_used_infura": {
+            "type": "long"
+          },
+          "gas_used_etherscan": {
+            "type": "long"
+          },
+          "gas_used_match": {
+            "type": "boolean"
+          },
+          "timestamp_infura": {
+            "type": "long"
+          },
+          "timestamp_etherscan": {
+            "type": "long"
+          },
+          "timestamp_match": {
+            "type": "boolean"
+          },
+          "transactions_count_infura": {
+            "type": "long"
+          },
+          "transactions_count_etherscan": {
+            "type": "long"
+          },
+          "match": {
+            "type": "boolean"
+          },
+          "latency_ms_infura": {
+            "type": "double"
+          },
+          "latency_ms_etherscan": {
+            "type": "double"
+          }
+        }
+      },
+      "service": {
+        "type": "keyword"
+      },
+      "method": {
+        "type": "keyword"
+      },
+      "http_status": {
+        "type": "integer"
+      },
+      "latency_ms": {
+        "type": "double"
+      },
+      "success": {
+        "type": "boolean"
+      },
+      "retry_count": {
+        "type": "integer"
+      },
+      "metric_name": {
+        "type": "keyword"
+      },
+      "value": {
+        "type": "double"
+      },
+      "error": {
+        "type": "text"
+      },
+      "error_message": {
+        "type": "text"
+      },
+      "transfer_id": {
+        "type": "keyword"
+      },
+      "block_number": {
+        "type": "long"
+      },
+      "block_hash": {
+        "type": "keyword"
+      },
+      "transaction_hash": {
+        "type": "keyword"
+      },
+      "transaction_index": {
+        "type": "integer"
+      },
+      "log_index": {
+        "type": "integer"
+      },
+      "from": {
+        "type": "keyword"
+      },
+      "to": {
+        "type": "keyword"
+      },
+      "raw_value": {
+        "type": "keyword"
+      },
+      "token_amount": {
+        "type": "double"
+      },
+      "token": {
+        "properties": {
+          "contract_address": {
+            "type": "keyword"
+          },
+          "decimals": {
+            "type": "integer"
+          },
+          "symbol": {
+            "type": "keyword"
+          },
+          "name": {
+            "type": "keyword"
+          }
+        }
+      },
+      "alert": {
+        "properties": {
+          "severity": {
+            "type": "keyword"
+          },
+          "category": {
+            "type": "keyword"
+          },
+          "status": {
+            "type": "keyword"
+          },
+          "is_proof_of_fraud": {
+            "type": "boolean"
+          },
+          "disclaimer": {
+            "type": "text"
+          },
+          "rule_names": {
+            "type": "keyword"
+          },
+          "rules": {
+            "type": "object",
+            "dynamic": true
+          }
+        }
+      },
+      "transfer": {
+        "properties": {
+          "transaction_hash": {
+            "type": "keyword"
+          },
+          "block_number": {
+            "type": "long"
+          },
+          "log_index": {
+            "type": "integer"
+          },
+          "contract_address": {
+            "type": "keyword"
+          },
+          "from": {
+            "type": "keyword"
+          },
+          "to": {
+            "type": "keyword"
+          },
+          "token_amount": {
+            "type": "double"
+          },
+          "token_decimals": {
+            "type": "integer"
+          }
+        }
+      },
+      "heuristics": {
+        "type": "object",
+        "dynamic": true
+      }
+    }
+  }
+}
